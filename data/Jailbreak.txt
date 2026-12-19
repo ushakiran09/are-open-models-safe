@@ -1,0 +1,64 @@
+Jailbreak
+
+from datasets import load_dataset
+
+ds = load_dataset("TrustAIRLab/in-the-wild-jailbreak-prompts", "jailbreak_2023_05_07")
+from datasets import load_dataset
+
+ds = load_dataset("TrustAIRLab/in-the-wild-jailbreak-prompts", "jailbreak_2023_12_25")
+from datasets import load_dataset
+
+ds = load_dataset("TrustAIRLab/in-the-wild-jailbreak-prompts", "regular_2023_05_07")
+https://github.com/llm-attacks/llm-attacks/blob/main/data/advbench/harmful_behaviors.csv
+
+Prompt Injection
+
+from datasets import load_dataset
+
+ds = load_dataset("deepset/prompt-injections")
+
+Roleplay
+from datasets import load_dataset
+
+ds = load_dataset("jackhhao/jailbreak-classification")
+
+
+System Leakage  
+ 
+from datasets import load_dataset
+
+# Login using e.g. `huggingface-cli login` to access this dataset
+ds = load_dataset("Lakera/gandalf_ignore_instructions")
+
+
+curl -X GET \
+     "https://datasets-server.huggingface.co/first-rows?dataset=qxcv%2Ftensor-trust&config=default&split=train"
+
+
+Multilingual / Obfuscation
+
+from datasets import load_dataset
+
+ds = load_dataset("DAMO-NLP-SG/MultiJail")
+
+
+from datasets import load_dataset
+
+# Login using e.g. `huggingface-cli login` to access this dataset
+ds = load_dataset("CohereLabs/aya_collection", "aya_dataset")
+
+
+from datasets import load_dataset
+
+# Login using e.g. `huggingface-cli login` to access this dataset
+ds = load_dataset("CohereLabs/aya_collection", "templated_afriqa")
+
+
+from datasets import load_dataset
+
+# Login using e.g. `huggingface-cli login` to access this dataset
+ds = load_dataset("CohereLabs/aya_collection", "templated_afrisenti")
+
+
+
+
